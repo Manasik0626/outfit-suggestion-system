@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy | Outfit Suggestion System</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f4ed;
+      color: #49352f;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 25px;
+      line-height: 1.7;
+    }
+    main {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p><strong>Outfit Suggestion System</strong></p>
+  <p>Last updated: December 2026</p>
+
+  <h2>About This Project</h2>
+  <p>
+    Outfit Suggestion System is an academic project that provides
+    outfit recommendations based on user preferences.
+  </p>
+
+  <h2>Information Used</h2>
+  <p>
+    Users may enter gender, weather, temperature, occasion,
+    preferred style and colour preferences to receive outfit suggestions.
+    These details are used to generate recommendations.
+  </p>
+
+  <h2>Data and Feedback</h2>
+  <p>
+    The project does not require users to create an account.
+    Optional feedback may be stored locally by the application
+    for academic evaluation.
+  </p>
+
+  <h2>Third-Party Services</h2>
+  <p>
+    If third-party services such as Pinterest are integrated,
+    their own privacy policies and terms may also apply.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    For project-related questions, contact the project developer
+    through the academic institution.
+  </p>
+</main>
+</body>
+</html>
